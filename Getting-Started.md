@@ -9,7 +9,7 @@ Use the following maven dependency to use JavaTelegramBot-API in your project:
     <dependency>
         <groupId>pro.zackpollard.telegrambot.api</groupId>
         <artifactId>jtelegram-botapi</artifactId>
-        <version>1.6.0</version>
+        <version>LATEST</version>
     </dependency>
 </dependencies>
 ```
